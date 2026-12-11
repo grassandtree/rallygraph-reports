@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="rallygraph-model" content="남자부 6664랠리 0.6955 · 여자부 5894랠리 0.6140"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6HFBHF2HKH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6HFBHF2HKH');</script><title>V-리그 경기 보고서</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root { color-scheme: light; --ink:#16181d; --muted:#6b7078; --line:#e3dfd6; --bg:#f7f5f0; --panel:#ffffff; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+       font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+       line-height:1.65; -webkit-font-smoothing: antialiased; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 16px 56px; }
+.brand { display:flex; justify-content:space-between; color:var(--muted); font-weight:700; font-size:.85rem;
+         letter-spacing:.04em; margin-bottom: 28px; }
+.brand a { text-decoration:none; }
+h1 { font-size: clamp(1.7rem, 6vw, 2.5rem); line-height:1.2; font-weight:900; margin: 0 0 20px; letter-spacing:-.01em; }
+.kicker { margin: 14px 0 4px; font-weight:800; font-size:1.05rem; color: var(--muted); }
+.kicker + h1 { margin-top: 0; }
+h2 { font-size: 1.2rem; font-weight:800; margin: 44px 0 10px; }
+.meta, .note, footer { color: var(--muted); font-size: .9rem; }
+.band { display:inline-block; background:var(--panel); border-radius:999px; padding:4px 14px; font-weight:700;
+        font-size:.85rem; margin-bottom:14px; }
+.summary { background: var(--panel); border-radius: 14px; padding: 16px 18px; margin: 18px 0; font-size:1.02rem; }
+.chip { display:inline-block; width:.75em; height:.75em; border-radius:50%; margin-right:.35em; vertical-align:baseline; }
+.bar { display:inline-block; width:5px; height:1.1em; border-radius:3px; margin-right:.6em; vertical-align:-0.15em; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+th:first-child, td:first-child, td.l, th.l { text-align: left; }
+th { color: var(--muted); font-weight: 600; font-size:.85rem; }
+table.score th, table.score td { padding: 10px 5px; }
+table.score td { font-size: 1.1rem; }
+table.score td.l { white-space: normal; font-weight: 700; }
+.compare td, .compare th { white-space: normal; text-align: left; } .compare td:first-child { white-space: nowrap; color: var(--muted); }
+table.score td.total { font-size: 1.7rem; font-weight: 900; padding-left: 10px; }
+@media (max-width: 480px) { table.score td { font-size: 1rem; } table.score .side { display: none; } }
+table.score .won { font-weight: 800; }
+table.score .lost, table.score tr.loser td { color: var(--muted); }
+.chart { width: 100%; margin: 4px 0 14px; }
+.tabs { display: flex; gap: 8px; margin: 0 0 22px; }
+.tab { flex: 1; text-align: center; padding: 10px 0; border-radius: 12px; background: var(--panel);
+       font-weight: 800; text-decoration: none; color: var(--muted); }
+.tab.on { background: var(--ink); color: var(--bg); }
+.teams { display: flex; flex-wrap: wrap; gap: 6px; margin: -6px 0 18px; }
+.tf { padding: 6px 12px; border-radius: 999px; background: var(--panel); font-size: .88rem; font-weight: 700;
+      text-decoration: none; color: var(--muted); white-space: nowrap; }
+.tf.on { background: var(--ink); color: var(--bg); }
+tr[hidden], section[hidden] { display: none; }
+.door { display: flex; justify-content: space-between; align-items: baseline; margin: 26px 0 6px;
+        padding: 16px 18px; border-radius: 14px; background: var(--panel); text-decoration: none; }
+.door-title { font-size: 1.3rem; font-weight: 900; }
+p.round { color: var(--muted); font-weight: 700; font-size: .88rem; margin: 18px 0 2px; }
+details.explain { margin: -4px 0 12px; color: var(--muted); font-size: .9rem; }
+details.explain summary { cursor: pointer; font-weight: 700; width: fit-content; list-style: none; }
+details.explain summary::-webkit-details-marker { display: none; }
+details.explain summary::before { content: "ⓘ "; }
+details.explain p { margin: 6px 0 0; background: var(--panel); border-radius: 10px; padding: 10px 12px; }
+.cards { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 0 10px;
+         margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+.cards a { flex: 0 0 44%; max-width: 210px; scroll-snap-align: start; }
+.cards img { width: 100%; height: auto; aspect-ratio: 4 / 5; display: block; border-radius: 10px;
+             background: #0e1117; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+dl dt { font-weight: 700; margin-top: 10px; } dl dd { margin: 0; color: var(--muted); font-size: .92rem; }
+a { color: inherit; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 14px; word-break: keep-all; }
+.wpbar { display:flex; height:16px; border-radius:8px; overflow:hidden; margin: 8px 0 6px; background: var(--line); }
+.wpbar span { display:block; height:100%; }
+.wplabels { display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem; }
+.hbar { display:inline-block; height:10px; border-radius:5px; vertical-align:middle; margin-right:8px; }
+.form { display:block; white-space:nowrap; margin-top:4px; }
+.form span { display:inline-block; min-width:1.9em; text-align:center; border-radius:6px; padding:0 4px; margin-right:3px;
+             font-size:.82rem; font-weight:800; }
+.form .w { background: var(--ink); color: var(--bg); }
+.form .l { border: 1px solid var(--line); color: var(--muted); }
+.points { padding-left: 1.3em; }
+.points li { margin: 8px 0; }
+.result { background: var(--panel); border-radius: 14px; padding: 12px 16px; margin: 12px 0; font-weight: 700; }
+</style></head><body><main><div class="brand"><span>RALLYGRAPH</span><span>V-리그 경기 보고서</span></div><h1>V-리그 경기 보고서</h1><p class="meta">경기마다 세트 승리확률, 결정적 랠리, 두 팀의 키 플레이어, 로테이션별 득실을 정리합니다. 경기 전에는 프리뷰를 싣고, 경기가 끝나면 예상과 결과를 견줍니다.</p><a class="door" href="women/index.html"><span class="door-title">여자부 →</span><span class="note">36경기 · 2라운드까지</span></a><div class="scroll"><table><tbody><tr><td class="l">12/11 금</td><td class="l"><a href="games/023-72/index.html">흥국생명 3:2 한국도로공사</a></td></tr><tr><td class="l">12/10 목</td><td class="l"><a href="games/023-70/index.html">GS칼텍스 0:3 현대건설</a></td></tr><tr><td class="l">12/09 수</td><td class="l"><a href="games/023-68/index.html">정관장 1:3 SOOP</a></td></tr></tbody></table></div><p class="round">다가오는 경기 프리뷰</p><div class="scroll"><table><tbody><tr><td class="l">12/12 토</td><td class="l"><a href="games/023-74/preview/index.html">IBK기업은행 vs SOOP</a></td></tr><tr><td class="l">12/13 일</td><td class="l"><a href="games/023-76/preview/index.html">정관장 vs GS칼텍스</a></td></tr></tbody></table></div><a class="door" href="men/index.html"><span class="door-title">남자부 →</span><span class="note">36경기 · 2라운드까지</span></a><div class="scroll"><table><tbody><tr><td class="l">12/11 금</td><td class="l"><a href="games/023-71/index.html">KB손해보험 1:3 현대캐피탈</a></td></tr><tr><td class="l">12/10 목</td><td class="l"><a href="games/023-69/index.html">대한항공 3:0 우리카드</a></td></tr><tr><td class="l">12/09 수</td><td class="l"><a href="games/023-67/index.html">OK저축은행 3:2 삼성화재</a></td></tr></tbody></table></div><p class="round">다가오는 경기 프리뷰</p><div class="scroll"><table><tbody><tr><td class="l">12/12 토</td><td class="l"><a href="games/023-73/preview/index.html">한국전력 vs 삼성화재</a></td></tr><tr><td class="l">12/13 일</td><td class="l"><a href="games/023-75/preview/index.html">대한항공 vs OK저축은행</a></td></tr></tbody></table></div><footer>기록 출처: KOVO. KOVO와 관련 없는 개인의 비공식 분석입니다.<br><a href="https://www.instagram.com/rally_graph/" rel="noopener">@rally_graph</a> · <a href="mailto:rallygraph@gmail.com">rallygraph@gmail.com</a><br>방문 통계를 위해 Google Analytics가 쿠키로 방문 기록(본 페이지, 접속 기기·브라우저, 대략의 지역, 유입 경로)을 모읍니다. 이름·연락처는 모으지 않습니다. 브라우저에서 쿠키를 막거나 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">차단 부가기능</a>을 쓰면 거부할 수 있습니다.</footer></main></body></html>
