@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="rallygraph-model" content="남자부 8807랠리 0.6934 · 여자부 7917랠리 0.6135"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6HFBHF2HKH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6HFBHF2HKH');</script><title>리시브가 아니라 그다음에서 갈렸습니다 · 11/29 일 · 여자부 · SOOP 3:0 한국도로공사 심층 분석</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root { color-scheme: light; --ink:#16181d; --muted:#6b7078; --line:#e3dfd6; --bg:#f7f5f0; --panel:#ffffff; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+       font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+       line-height:1.65; -webkit-font-smoothing: antialiased; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 16px 56px; }
+.brand { display:flex; justify-content:space-between; color:var(--muted); font-weight:700; font-size:.85rem;
+         letter-spacing:.04em; margin-bottom: 28px; }
+.brand a { text-decoration:none; }
+/* 게시물 종류 표지. 인스타 카드와 같은 규칙: 프리뷰는 남색(카드 바탕 NAVY), 리뷰는 검정, 남녀부는 글자로 */
+.kind { display:inline-block; border-radius:999px; padding:2px 12px; color:#f2f4f7; letter-spacing:0; }
+.kind.review { background:#0e1117; } .kind.preview { background:#0c1a33; }
+.kind.essay { background:transparent; color:var(--ink); border:1.5px solid var(--ink); padding:1px 11px; }
+h1 { font-size: clamp(1.7rem, 6vw, 2.5rem); line-height:1.2; font-weight:900; margin: 0 0 20px; letter-spacing:-.01em; }
+.kicker { margin: 14px 0 4px; font-weight:800; font-size:1.05rem; color: var(--muted); }
+.kicker + h1 { margin-top: 0; }
+h2 { font-size: 1.2rem; font-weight:800; margin: 44px 0 10px; }
+.meta, .note, footer { color: var(--muted); font-size: .9rem; }
+.band { display:inline-block; background:var(--panel); border-radius:999px; padding:4px 14px; font-weight:700;
+        font-size:.85rem; margin-bottom:14px; }
+.summary { background: var(--panel); border-radius: 14px; padding: 16px 18px; margin: 18px 0; font-size:1.02rem; }
+.pv-answer { margin: -6px 0 18px; color: var(--muted); font-weight:700; }
+.chip { display:inline-block; width:.75em; height:.75em; border-radius:50%; margin-right:.35em; vertical-align:baseline; }
+.bar { display:inline-block; width:5px; height:1.1em; border-radius:3px; margin-right:.6em; vertical-align:-0.15em; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+th:first-child, td:first-child, td.l, th.l { text-align: left; }
+th { color: var(--muted); font-weight: 600; font-size:.85rem; }
+table.score th, table.score td { padding: 10px 5px; }
+table.score td { font-size: 1.1rem; }
+table.score td.l { white-space: normal; font-weight: 700; }
+.compare td, .compare th { white-space: normal; text-align: left; } .compare td:first-child { white-space: nowrap; color: var(--muted); }
+table.score td.total { font-size: 1.7rem; font-weight: 900; padding-left: 10px; }
+@media (max-width: 480px) { table.score td { font-size: 1rem; } table.score .side { display: none; } }
+table.score .won { font-weight: 800; }
+table.score .lost, table.score tr.loser td { color: var(--muted); }
+.chart { width: 100%; margin: 4px 0 14px; }
+.tabs { display: flex; gap: 8px; margin: 0 0 22px; }
+.tab { flex: 1; text-align: center; padding: 10px 0; border-radius: 12px; background: var(--panel);
+       font-weight: 800; text-decoration: none; color: var(--muted); }
+.tab.on { background: var(--ink); color: var(--bg); }
+.teams { display: flex; flex-wrap: wrap; gap: 6px; margin: -6px 0 18px; }
+.tf { padding: 6px 12px; border-radius: 999px; background: var(--panel); font-size: .88rem; font-weight: 700;
+      text-decoration: none; color: var(--muted); white-space: nowrap; }
+.tf.on { background: var(--ink); color: var(--bg); }
+tr[hidden], section[hidden] { display: none; }
+.door { display: flex; justify-content: space-between; align-items: baseline; margin: 26px 0 6px;
+        padding: 16px 18px; border-radius: 14px; background: var(--panel); text-decoration: none; }
+.door-title { font-size: 1.3rem; font-weight: 900; }
+p.round { color: var(--muted); font-weight: 700; font-size: .88rem; margin: 18px 0 2px; }
+details.explain { margin: -4px 0 12px; color: var(--muted); font-size: .9rem; }
+details.explain summary { cursor: pointer; font-weight: 700; width: fit-content; list-style: none; }
+details.explain summary::-webkit-details-marker { display: none; }
+details.explain summary::before { content: "ⓘ "; }
+details.explain p { margin: 6px 0 0; background: var(--panel); border-radius: 10px; padding: 10px 12px; }
+.cards { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 0 10px;
+         margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+.cards a { flex: 0 0 44%; max-width: 210px; scroll-snap-align: start; }
+.cards img { width: 100%; height: auto; aspect-ratio: 4 / 5; display: block; border-radius: 10px;
+             background: #0e1117; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+dl dt { font-weight: 700; margin-top: 10px; } dl dd { margin: 0; color: var(--muted); font-size: .92rem; }
+a { color: inherit; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 14px; word-break: keep-all; }
+.wpbar { display:flex; height:16px; border-radius:8px; overflow:hidden; margin: 8px 0 6px; background: var(--line); }
+.wpbar span { display:block; height:100%; }
+.wplabels { display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem; }
+.hbar { display:inline-block; height:10px; border-radius:5px; vertical-align:middle; margin-right:8px; }
+.form { display:block; white-space:nowrap; margin-top:4px; }
+.form span { display:inline-block; min-width:1.9em; text-align:center; border-radius:6px; padding:0 4px; margin-right:3px;
+             font-size:.82rem; font-weight:800; }
+.form .w { background: var(--ink); color: var(--bg); }
+.form .l { border: 1px solid var(--line); color: var(--muted); }
+.points { padding-left: 1.3em; }
+.points li { margin: 8px 0; }
+.result { background: var(--panel); border-radius: 14px; padding: 12px 16px; margin: 12px 0; font-weight: 700; }
+h3 { font-size: 1.05rem; font-weight: 800; margin: 28px 0 6px; }
+table.essay td, table.essay th { white-space: normal; }
+table.essay .which { display: block; color: var(--muted); font-size: .85rem; font-weight: 700; }
+table.door-list td:first-child { width: 7.5em; }
+.essay p { word-break: keep-all; }
+</style></head><body><main><div class="brand"><a href="../../index.html">RALLYGRAPH</a><span><span class="kind essay">심층 분석</span></span></div><p class="kicker">SOOP 3:0 한국도로공사 · 11/29 일 경기 심층 분석</p><h1>리시브가 아니라 그다음에서 갈렸습니다</h1><p class="meta">11/29 일 · 여자부 · SOOP 3:0 한국도로공사 · 2026-12-11 작성 · <a href="../../games/023-52/index.html">경기 리뷰 보기 →</a></p><div class="essay"><p>11월 29일 숲 스타디움에서 SOOP이 한국도로공사를 3:0(25–22, 25–22, 25–22)으로 이겼습니다. 경기 전 도로공사는 6연승 중인 2위였고, SOOP은 개막 7연패로 최하위였습니다. SOOP의 창단 첫 승이기도 합니다. 이 글은 공개 경기 기록으로 이 경기가 어디서, 어떻게 갈렸는지 봅니다.</p><p><b>요약.</b> 도로공사는 리시브 정확률이 평소보다 좋았지만, 리시브가 흔들린 뒤 첫 공격을 만들지 못했습니다. SOOP은 그 공을 블로킹과 디그 뒤 반격으로 점수로 바꿨습니다. 왜 그렇게 됐는지는 기록만으로 확정할 수 없어서, 가능성 셋을 남깁니다.</p><div class="scroll"><table class="essay"><thead><tr><th class="l">층</th><th class="">질문</th><th class="">이 경기</th><th class="">확신</th></tr></thead><tbody><tr><td class="l">현상</td><td class="">어디서 점수가 갈렸나</td><td class="">도로공사 사이드아웃 50.7%(평소 66.1%), 약 −11점</td><td class="">강함</td></tr><tr><td class="l">메커니즘</td><td class="">무엇이 무너졌나</td><td class="">흔들린 리시브 뒤 첫 공격, SOOP의 블로킹·반격</td><td class="">보통</td></tr><tr><td class="l">원인</td><td class="">왜 그랬나</td><td class="">가능성 셋, 확정하지 못함</td><td class="">약함~보통</td></tr></tbody></table></div><h2>현상: 사이드아웃에서 약 11점</h2><p>도로공사가 리시브한 랠리 73개에서 딴 점수는 37점(50.7%)입니다. 시즌 평소 비율(66.1%)이었다면 약 48점이 기대되므로 11점쯤 모자랍니다. 도로공사 10경기 중 가장 낮은 사이드아웃률이고, 평소와의 차이는 우연으로 보기 어려운 크기(약 2.8 표준오차)입니다. 반대로 도로공사가 서브한 랠리에서는 기대보다 약 2점을 더 땄습니다. 둘을 더한 약 −9점이 실제 점수 차(66:75)와 같습니다. 경기는 도로공사가 리시브하는 쪽에서만 기울었습니다.</p><p>그래서 서브 범실이 많았던 것은 큰 원인이 아닙니다. 서브 쪽은 에이스 6개(평소 비율이면 약 3개) 덕분에 오히려 평소보다 좋았고, 에이스와 범실을 합친 손익은 평소 대비 약 −1점입니다.</p><h2>메커니즘: 리시브가 아니라 그다음</h2><p>도로공사 리시브 정확률은 38.8%로 시즌 36.3%보다 높았습니다. 에이스를 내준 비율(4.5%)도 평소와 같습니다. "리시브가 무너졌다"는 설명은 기록과 맞지 않습니다.</p><div class="scroll"><table class="essay"><thead><tr><th class="l">도로공사 공격</th><th class="">이 경기</th><th class="">평소</th></tr></thead><tbody><tr><td class="l">정확한 리시브 뒤 첫 공격 효율</td><td class="">53.8% (26회)</td><td class="">36.9%</td></tr><tr><td class="l">흔들린 리시브 뒤 첫 공격까지 못 간 비율</td><td class="">26% (38번 중 10번)</td><td class="">12%</td></tr><tr><td class="l">흔들린 리시브 뒤 첫 공격 효율</td><td class="">−3.6% (28회)</td><td class="">31.6%</td></tr><tr><td class="l">흔들린 리시브 뒤 오픈 공격 비중</td><td class="">78%</td><td class="">48%</td></tr><tr><td class="l">블로킹 당한 비율</td><td class="">8.8%</td><td class="">5.1%</td></tr></tbody></table></div><p>리시브가 정확할 때는 평소보다 잘 풀렸습니다. 무너진 곳은 리시브가 흔들렸을 때입니다. 흔들린 공은 평소의 두 배 비율로 첫 공격까지 가지 못했고, 첫 공격까지 간 공은 대부분 오픈으로 몰렸습니다. 그 오픈은 범실보다 SOOP의 블로킹과 디그에 걸려 반격 점수가 되는 쪽으로 끝났습니다. 도로공사의 시즌 강점은 리시브가 흔들려도 공격 효율 30%대(리그 평균 약 24%)를 내는 것이었는데, 이 경기에서는 그 강점만 사라졌습니다.</p><h3>SOOP 쪽에서 본 같은 랠리</h3><ul class="points"><li>블로킹 득점이 세트당 3.33개로 시즌 1.87개의 약 1.8배였습니다. 하혜진이 4개, 이즈쉬에가 3개를 잡았습니다.</li><li>디그 뒤 공격 효율은 34.4%로 평소 18.1%의 두 배 가까이 됐습니다. 김세진 감독은 3세트를 두고 "트랜지션 상황에서 이즈 쉬에를 뒤로 돌려서 공을 줘보자고 했고, 그게 주효했다"고 말했습니다(<a href="https://www.segye.com/newsView/20261130512401" rel="noopener">세계일보, 2026-11-30</a>). 반격이 좋아진 데에는 의도한 전술 변화도 있었습니다.</li><li>범실은 12개로 평소 비율(약 17개)보다 5개쯤 적었습니다.</li><li>선수로는 이즈쉬에(14득점, 공격 효율 53.3%), 박은서, 고의정이 평소 이상이었습니다.</li></ul><h2>세 세트, 같은 25–22, 다른 흐름</h2><p>점수는 SOOP–도로공사 순서입니다.</p><ul class="points"><li><b>1세트</b>: SOOP이 12–11에서 7연속 득점으로 19–11까지 달아났습니다. 도로공사는 20–12에서 모마가 일곱 번 연속 서브하는 동안(에이스 3개) 8연속 득점해 20–20을 만들었습니다. 그 뒤 SOOP이 다섯 점, 도로공사가 두 점을 땄습니다.</li><li><b>2세트</b>: 도로공사가 6–4에서 6연속 득점으로 6–10까지 앞섰지만 따라잡혔습니다. 16–16부터는 SOOP이 리시브 뒤 첫 공격을 거의 다 성공시키고 블로킹 2개를 더해 세트를 가져갔습니다.</li><li><b>3세트</b>: SOOP이 1–1에서 7연속 득점해 8–1이 됐습니다. 그 뒤로는 도로공사가 21–17로 더 많이 땄지만 따라잡지 못했습니다.</li></ul><p>박은서와 이즈쉬에의 서브 차례에서 도로공사의 사이드아웃 실패 36번 중 12번이 나왔습니다. 두 선수의 에이스는 합쳐 1개뿐이어서, 점수는 서브 자체보다 그 뒤 랠리에서 났습니다.</p><p>막판 집중력 문제로 보기 쉽지만, 손해는 20점 전에 더 컸습니다. 20점 전 도로공사의 공격 효율은 19.3%로 시즌 29.2%보다 크게 낮았고, 3세트는 마무리와 상관없이 초반에 갈렸습니다.</p><h2>원인: 가능성 셋</h2><p>경기 기록에는 서브가 떨어진 자리, 리시브 높이, 토스의 질, 블로커 수가 없습니다. 그래서 아래는 모두 가설이고, 가리려면 경기 영상이 필요합니다.</p><h3>가능성 1. 공격이 단조로워 블로킹에 읽혔을 수 있습니다 (확신: 약함~보통)</h3><ul class="points"><li>미들블로커의 공격 비중이 9.4%로 시즌 14.8%보다 낮았습니다. 리시브가 정확할 때도 미들은 26번 중 3번만 썼습니다(시즌 약 26%).</li><li>속공은 5번 모두 점수가 되지 않았고, 미들블로커 공격 10번 중 5번이 블로킹에 막혔습니다. 공격 유형의 다양성은 시즌에서 가장 낮았고, 블로킹 당한 비율은 10경기 중 가장 높았습니다.</li><li>반대 근거: 리시브가 흔들리면 원래 미들을 쓰기 어렵습니다. 리시브가 정확할 때는 같은 분배로도 효율 53.8%가 나왔습니다.</li></ul><h3>가능성 2. SOOP 서브가 리시브를 평소보다 깊게 흔들었을 수 있습니다 (확신: 약함~보통)</h3><ul class="points"><li>흔들린 리시브가 첫 공격까지 가지 못한 비율이 평소의 두 배였고, 세터가 아닌 선수가 올린 공이 27번 중 6번이었습니다.</li><li>리베로의 리시브는 10개로 평소(경기당 약 18개)보다 적었고, 그만큼 아웃사이드 히터 둘이 많이 받았습니다. 서브가 리베로를 피해 들어갔다는 정황입니다.</li><li>반대 근거: 리시브 정확률과 에이스를 내준 비율은 평소와 같거나 좋았습니다. 리시브 기록은 정확·기타·실패 세 단계뿐이라 흔들림의 깊이는 간접 증거로만 남습니다.</li></ul><h3>가능성 3. 주 공격 경로가 몇 주째 무뎌진 상태였을 수 있습니다 (확신: 약함~보통)</h3><ul class="points"><li>도로공사 주 공격수의 공격 성공률은 시즌 첫 5경기보다 11월 20일 이후 5경기에서 약 11%p 낮았습니다. 상대 팀 수비 수준을 감안해도 하락은 남습니다. 이 경기는 그 추세 안에 있었고, 유독 나빴던 날은 아닙니다.</li><li>같은 시기 김영래 감독은 주전들의 체력 회복과 잔부상 관리를 여러 번 언급했습니다(<a href="https://www.mydaily.co.kr/page/view/2026120221464055524" rel="noopener">마이데일리, 2026-12-02</a>). 주전에게 쉴 틈을 줄 대체 자원이 적었던 시기와 겹칩니다.</li><li>반대 근거: 비슷하게 공격이 막혔던 11월 25일 경기는 도로공사가 3:0으로 이겼습니다. 이 경기에서도 모마는 서브 에이스 5개를 냈고, 세트 후반 공격은 10번 중 6번 성공했습니다.</li><li>한 선수의 문제로 읽기보다, 팀의 첫 번째 해결 수단이 무뎌진 상태에서 다른 경로까지 막힌 날로 읽는 편이 기록에 맞습니다.</li></ul><p>SOOP이 시즌 기록보다 실제로 강했다는 설명도 확인했습니다. 부상에서 돌아온 선수들이 이 경기와 같은 선발로 나온 다른 두 경기에서는 SOOP의 브레이크와 블로킹이 평소 수준이었습니다. 그래서 이 설명은 대부분 맞지 않습니다.</p><h2>원인에서 뺀 것</h2><ul class="points"><li>리시브 정확률: 평소보다 좋았습니다.</li><li>서브 범실: 에이스와 합친 손익이 평소 대비 약 −1점입니다.</li><li>막판 집중력: 손해는 20점 전과 3세트 초반에 더 컸습니다.</li><li>주전 결장: 도로공사 주전은 세 세트 모두 평소대로 나왔습니다.</li></ul><h2>경기 전 예상</h2><p>이 경기보다 앞선 경기만으로 지금 다시 계산한 SOOP의 경기 전 예상 승률은 약 2%입니다. 이변은 맞지만 이 숫자는 과신한 값입니다. 계산은 홈 이점과 선수 결장을 보지 않고, 두 팀이 7경기씩만 치른 시점의 기록으로 냈으며, 부상에서 돌아온 SOOP 선수들의 효과도 담지 못합니다. "도로공사가 뚜렷이 우세했다" 정도로 읽는 것이 안전합니다.</p><h2>언론은 어떻게 봤나</h2><p>경기 뒤 기사들은 주로 SOOP의 7연패 탈출과 창단 첫 승을 다뤘습니다. 도로공사 쪽 패인 설명이나 김영래 감독의 경기 직후 발언은 찾지 못했습니다. 일부 기사는 범실을 패인으로 꼽았지만, 이 글은 위의 이유로 범실을 큰 원인으로 보지 않습니다(<a href="https://supple.kr/news/cmx1moulnrsilkwp8p40368da" rel="noopener">연합뉴스 종합 재게재</a>, <a href="https://m.dailian.co.kr/news/view/1721001/" rel="noopener">데일리안</a>).</p><h2>읽는 법</h2><ul class="points"><li>'평소'는 2026-12-08까지 치른 경기에서 이 경기를 뺀 값입니다. 이 경기보다 뒤에 치른 경기도 들어 있습니다. 숫자는 2026-12-11에 계산했습니다.</li><li>사이드아웃률은 상대 서브를 받아 점수를 딴 비율, 브레이크율은 우리 서브로 점수를 딴 비율입니다. 공격 효율은 (공격 성공 − 공격 범실 − 블로킹 당함) ÷ 공격 시도입니다.</li><li>'흔들린 리시브'는 공식 기록에서 정확도 '기타'로 적힌 리시브입니다.</li><li>한 경기 분석이라 대부분 칸의 표본이 30개 미만입니다. 방향은 참고할 만하지만 크기는 약하게 읽어야 합니다. 여러 지표에서 시즌 최저·최고를 찾다 보면 우연히 튀는 값도 나옵니다.</li><li>확신(강함·보통·약함)은 "이것이 패인이었다"는 판단에 대한 것이고, 숫자 자체의 정확도에 대한 것이 아닙니다.</li></ul></div><p class="note"><a href="../../index.html">← 처음으로</a></p><footer>기록 출처: KOVO. KOVO와 관련 없는 개인의 비공식 분석입니다.<br><a href="https://www.instagram.com/rally_graph/" rel="noopener">@rally_graph</a> · <a href="mailto:rallygraph@gmail.com">rallygraph@gmail.com</a><br>방문 통계를 위해 Google Analytics가 쿠키로 방문 기록(본 페이지, 접속 기기·브라우저, 대략의 지역, 유입 경로)을 모읍니다. 이름·연락처는 모으지 않습니다. 브라우저에서 쿠키를 막거나 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">차단 부가기능</a>을 쓰면 거부할 수 있습니다.</footer></main></body></html>
